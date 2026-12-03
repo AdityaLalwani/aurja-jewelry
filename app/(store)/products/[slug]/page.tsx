@@ -15,6 +15,7 @@ import {
 } from "@/lib/storefront-data";
 import { JsonLd } from "@/components/JsonLd";
 import { site } from "@/lib/site";
+import { stripHtmlTags } from "@/lib/text";
 
 type ProductPageProps = {
   params: Promise<{ slug: string }>;
@@ -26,13 +27,8 @@ export async function generateMetadata(
   const { slug } = await props.params;
   const product = await getJewelryProductBySlug(slug);
   const description =
-    product?.meta_description?.trim() ||
-    product?.description
-      ?.replace(/<\/p>\s*<p\b[^>]*>/gi, " ")
-      .replace(/<\/?p\b[^>]*>/gi, "")
-      .replace(/<[^>]+>/g, "")
-      .trim()
-      .slice(0, 150);
+    stripHtmlTags(product?.meta_description) ||
+    stripHtmlTags(product?.description).slice(0, 150);
   const title =
     product?.meta_title?.trim() ||
     (product ? `${product.name} | AURJA` : "Piece not found | AURJA");
@@ -72,10 +68,7 @@ export default async function ProductPage(props: ProductPageProps) {
 
   const recommendedProducts = await getJewelryProductRecommendations(product, 8);
   const { attributes } = product;
-  const description = product.description
-    ?.replace(/<\/p>\s*<p\b[^>]*>/gi, "\n\n")
-    .replace(/<\/?p\b[^>]*>/gi, "")
-    .trim();
+  const description = stripHtmlTags(product.description);
   const specifications: { label: string; value: string }[] = [
     ...(attributes.product_category
       ? [{ label: "Category", value: attributes.product_category }]
