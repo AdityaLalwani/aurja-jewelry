@@ -15,6 +15,8 @@ const BREAKUP_FIELDS = [
   "goldlabour",
   "Stonecost",
 ];
+const GOLD_COST_TO_SELLING_PRICE_MULTIPLIER = 1.3;
+const SILVER_COST_TO_SELLING_PRICE_MULTIPLIER = 1.5;
 
 function parseArgs(args) {
   const parsed = { apply: false };
@@ -74,7 +76,13 @@ function parsePriceBreakup(value, productId) {
   }
   const result = {};
   for (const field of BREAKUP_FIELDS) {
-    const amount = breakup[field];
+    let amount = breakup[field];
+    if (
+      (field === "nwsilver" || field === "silverlabour") &&
+      String(amount ?? "").trim() === ""
+    ) {
+      amount = 0;
+    }
     if (
       (typeof amount !== "number" && typeof amount !== "string") ||
       String(amount).trim() === "" ||
@@ -133,19 +141,21 @@ function getVariantMetal(variant, product) {
 }
 
 function calculatePrice(kind, breakup, rates) {
+  let costPrice;
   if (kind === "925silver") {
-    return Math.round(
+    costPrice =
       breakup.nwsilver * (rates.silverrate + breakup.silverlabour) +
-      breakup.Stonecost
-    );
+      breakup.Stonecost;
+    return Math.round(costPrice * SILVER_COST_TO_SELLING_PRICE_MULTIPLIER);
+  } else {
+    const weight = breakup[`nw${kind}`];
+    const purity = { "9k": 0.4, "14k": 0.6, "18k": 0.76 }[kind];
+    if (purity === undefined) throw new Error(`Unsupported metal type "${kind}".`);
+    costPrice =
+      weight * (rates.goldrate * purity + breakup.goldlabour) +
+      breakup.Stonecost;
   }
-  const weight = breakup[`nw${kind}`];
-  const purity = { "9k": 0.4, "14k": 0.6, "18k": 0.76 }[kind];
-  if (purity === undefined) throw new Error(`Unsupported metal type "${kind}".`);
-  return Math.round(
-    weight * (rates.goldrate * purity + breakup.goldlabour) +
-      breakup.Stonecost,
-  );
+  return Math.round(costPrice * GOLD_COST_TO_SELLING_PRICE_MULTIPLIER);
 }
 
 function convertInrToUsd(priceInr, usdPerInr) {
