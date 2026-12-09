@@ -4,21 +4,6 @@ const nextConfig: NextConfig = {
   allowedDevOrigins: ["192.168.10.47"],
   async redirects() {
     return [
-      {
-        source: "/:path*",
-        has: [{ type: "host", value: "www.aurja.co.in" }],
-        destination: "https://aurja.co.in/:path*",
-        statusCode: 301,
-      },
-      {
-        source: "/:path*",
-        has: [
-          { type: "host", value: "aurja.co.in" },
-          { type: "header", key: "x-forwarded-proto", value: "http" },
-        ],
-        destination: "https://aurja.co.in/:path*",
-        statusCode: 301,
-      },
       ...[
         "rings",
         "earrings",

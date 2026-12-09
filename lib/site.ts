@@ -8,7 +8,7 @@ export const site = {
   name: "AURJA",
   tagline: "Shaped for Stories",
   /** Canonical public website URL used across metadata and generated links. */
-  url: "https://aurja.co.in",
+  url: "https://www.aurja.co.in",
   logo: "/logo.jpeg",
   /** Instagram handle, without the @ — used for profile links across the site. */
   instagram: "aurja.co",
