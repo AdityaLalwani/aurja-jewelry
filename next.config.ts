@@ -6,18 +6,18 @@ const nextConfig: NextConfig = {
     return [
       {
         source: "/:path*",
-        has: [{ type: "host", value: "aurja.co.in" }],
-        destination: "https://www.aurja.co.in/:path*",
-        permanent: true,
+        has: [{ type: "host", value: "www.aurja.co.in" }],
+        destination: "https://aurja.co.in/:path*",
+        statusCode: 301,
       },
       {
         source: "/:path*",
         has: [
-          { type: "host", value: "www.aurja.co.in" },
+          { type: "host", value: "aurja.co.in" },
           { type: "header", key: "x-forwarded-proto", value: "http" },
         ],
-        destination: "https://www.aurja.co.in/:path*",
-        permanent: true,
+        destination: "https://aurja.co.in/:path*",
+        statusCode: 301,
       },
       ...[
         "rings",

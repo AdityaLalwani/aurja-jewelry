@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   description:
     "Shop certified diamond and hallmarked gold jewellery handcrafted in Surat. Rings, earrings, pendants, bracelets and custom designs. Visit our atelier at Surat Diamond Bourse.",
   alternates: {
-    canonical: "/",
+    canonical: `${site.url}/`,
   },
 };
 
@@ -49,8 +49,8 @@ export default function HomePage() {
     "@type": ["Organization", "LocalBusiness", "JewelryStore"],
     "@id": `${site.url}/#organization`,
     name: "AURJA",
-    url: site.url,
-    logo: `${site.url}${site.logo}`,
+    url: `${site.url}/`,
+    logo: `${site.url}/icon-512.png?v=2`,
     image: `${site.url}/intro.webp`,
     telephone: `+${site.contact.whatsapp}`,
     email: site.contact.email,
@@ -72,7 +72,8 @@ export default function HomePage() {
     "@type": "WebSite",
     "@id": `${site.url}/#website`,
     name: "AURJA",
-    url: site.url,
+    alternateName: ["Aurja", "AURJA Diamond Jewellery"],
+    url: `${site.url}/`,
   };
 
   return (
