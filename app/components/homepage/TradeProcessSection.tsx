@@ -40,13 +40,33 @@ export function TradeProcessSection() {
           tone="inverse"
         />
 
-        <ol className="mt-10 grid gap-8 border-t border-white/15 pt-8 sm:mt-14 sm:grid-cols-2 lg:grid-cols-4">
+        <ol className="relative mt-10 grid gap-4 sm:mt-14 sm:grid-cols-2 lg:grid-cols-4">
           {steps.map((step) => (
-            <li key={step.number}>
-              <span className="text-xs font-medium tracking-[0.2em] text-amber-300">
-                {step.number}
-              </span>
-              <h3 className="mt-4 font-display text-xl text-white">
+            <li
+              key={step.number}
+              className="relative overflow-hidden rounded-2xl border border-white/10 bg-white/[0.04] p-6 transition-colors hover:border-amber-200/40 hover:bg-white/[0.07] motion-safe:animate-fade-up"
+              style={{ animationDelay: `${Number(step.number) * 90}ms` }}
+            >
+              <div className="flex items-center justify-between">
+                <span className="flex h-11 w-11 items-center justify-center rounded-full border border-amber-200/40 font-display text-sm text-amber-200">
+                  {step.number}
+                </span>
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 32 32"
+                  fill="none"
+                  className="h-8 w-8 text-amber-100/70"
+                >
+                  <circle cx="16" cy="16" r="11.5" stroke="currentColor" />
+                  <path
+                    d="M10 16h12m-5-5 5 5-5 5"
+                    stroke="currentColor"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                </svg>
+              </div>
+              <h3 className="mt-7 font-display text-xl text-white">
                 {step.title}
               </h3>
               <p className="mt-3 text-sm leading-6 text-stone-300">

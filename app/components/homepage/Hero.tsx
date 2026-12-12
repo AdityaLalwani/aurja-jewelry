@@ -1,5 +1,7 @@
 import Link from "next/link";
+import Image from "next/image";
 import { home } from "@/lib/site";
+import { tradeImages } from "@/lib/trade-images";
 import { ChevronDownIcon } from "../icons";
 import { HeroVideo } from "./HeroVideo";
 
@@ -21,11 +23,25 @@ export function Hero({
       data-hero
       className="relative flex h-[100svh] min-h-[100svh] items-end overflow-hidden bg-stone-950 text-white"
     >
+      {!isIndiaStorefront && (
+        <Image
+          src={tradeImages.necklaceModel}
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover object-center"
+        />
+      )}
       <HeroVideo />
 
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-gradient-to-r from-black/65 via-black/25 to-transparent"
+        className={`pointer-events-none absolute inset-0 ${
+          isIndiaStorefront
+            ? "bg-gradient-to-r from-black/65 via-black/25 to-transparent"
+            : "bg-gradient-to-r from-black/75 via-black/45 to-black/10"
+        }`}
       />
       <div
         aria-hidden="true"
