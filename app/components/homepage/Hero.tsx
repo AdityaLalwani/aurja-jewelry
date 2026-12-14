@@ -28,7 +28,7 @@ export function Hero({
           src={tradeImages.necklaceModel}
           alt=""
           fill
-          priority
+          loading="eager"
           sizes="100vw"
           className="object-cover object-center"
         />

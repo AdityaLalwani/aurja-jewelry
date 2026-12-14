@@ -126,7 +126,7 @@ export function TradePageShell({
                     src={TRADE_PAGE_IMAGES[slug]}
                     alt={`AURJA jewellery design detail for ${page.eyebrow.toLowerCase()}`}
                     fill
-                    priority
+                    loading="eager"
                     sizes="(min-width: 1024px) 48vw, 100vw"
                     className="object-cover transition-transform duration-700 motion-safe:hover:scale-105"
                   />
