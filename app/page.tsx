@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   description:
     "AURJA is a diamond jewellery manufacturer and wholesale supplier in Surat, India, offering private label and OEM manufacturing for jewellers and brands.",
   alternates: {
-    canonical: "/",
+    canonical: `${site.url}/`,
   },
 };
 
@@ -57,8 +57,8 @@ export default async function HomePage() {
     "@type": ["Organization", "LocalBusiness", "JewelryStore"],
     "@id": `${site.url}/#organization`,
     name: "AURJA",
-    url: site.url,
-    logo: `${site.url}${site.logo}`,
+    url: `${site.url}/`,
+    logo: `${site.url}/icon-512.png?v=2`,
     image: `${site.url}/intro.webp`,
     telephone: `+${site.contact.whatsapp}`,
     email: site.contact.email,
@@ -80,7 +80,8 @@ export default async function HomePage() {
     "@type": "WebSite",
     "@id": `${site.url}/#website`,
     name: "AURJA",
-    url: site.url,
+    alternateName: ["Aurja", "AURJA Diamond Jewellery"],
+    url: `${site.url}/`,
   };
 
   return (

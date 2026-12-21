@@ -20,11 +20,11 @@ const breakup = {
   Stonecost: 1200,
 };
 
-test("price formulas apply purity, labour, and stone costs", () => {
-  assert.equal(calculatePrice("925silver", breakup, { silverrate: 100, goldrate: 6000 }), 1872);
-  assert.equal(calculatePrice("9k", breakup, { silverrate: 100, goldrate: 6000 }), 6765);
-  assert.equal(calculatePrice("14k", breakup, { silverrate: 100, goldrate: 6000 }), 10248);
-  assert.equal(calculatePrice("18k", breakup, { silverrate: 100, goldrate: 6000 }), 13225);
+test("price formulas apply purity, labour, stone costs, and metal-specific margins", () => {
+  assert.equal(calculatePrice("925silver", breakup, { silverrate: 100, goldrate: 6000 }), 2808);
+  assert.equal(calculatePrice("9k", breakup, { silverrate: 100, goldrate: 6000 }), 8795);
+  assert.equal(calculatePrice("14k", breakup, { silverrate: 100, goldrate: 6000 }), 13322);
+  assert.equal(calculatePrice("18k", breakup, { silverrate: 100, goldrate: 6000 }), 17193);
 });
 
 test("INR prices convert to USD and standalone USD products get INR prices", () => {
@@ -57,6 +57,18 @@ test("breakup accepts JSON text and rejects missing or invalid values", () => {
   assert.deepEqual(
     parsePriceBreakup("2.4|2.1|2.35|2.5|180|250|1200", "ring"),
     breakup,
+  );
+  assert.deepEqual(
+    parsePriceBreakup("|1.14|1.49|1.69||2600|10800", "bracelet"),
+    {
+      nwsilver: 0,
+      nw9k: 1.14,
+      nw14k: 1.49,
+      nw18k: 1.69,
+      silverlabour: 0,
+      goldlabour: 2600,
+      Stonecost: 10800,
+    },
   );
   assert.throws(
     () => parsePriceBreakup({ ...breakup, nw14k: "bad" }, "ring"),
@@ -97,16 +109,16 @@ test("variant pricing updates INR variant and metal option prices, retaining oth
     goldrate: 6000,
   }, 0.01);
 
-  assert.equal(plan.product.price_inr, 1872);
-  assert.equal(plan.product.price, 18.72);
-  assert.equal(plan.product.attributes.price_usd, 18.72);
-  assert.equal(plan.product.options[0].values[0].price, 18.72);
-  assert.equal(plan.product.options[0].values[0].price_inr, 1872);
-  assert.equal(plan.product.options[0].values[1].price_inr, 13225);
-  assert.equal(plan.variants[0].price_inr, 1872);
-  assert.equal(plan.variants[0].price, 18.72);
-  assert.equal(plan.variants[1].price_inr, 13225);
-  assert.equal(plan.variants[1].price, 132.25);
+  assert.equal(plan.product.price_inr, 2808);
+  assert.equal(plan.product.price, 28.08);
+  assert.equal(plan.product.attributes.price_usd, 28.08);
+  assert.equal(plan.product.options[0].values[0].price, 28.08);
+  assert.equal(plan.product.options[0].values[0].price_inr, 2808);
+  assert.equal(plan.product.options[0].values[1].price_inr, 17193);
+  assert.equal(plan.variants[0].price_inr, 2808);
+  assert.equal(plan.variants[0].price, 28.08);
+  assert.equal(plan.variants[1].price_inr, 17193);
+  assert.equal(plan.variants[1].price, 171.93);
   assert.throws(
     () =>
       buildPriceUpdatePlan(
