@@ -23,9 +23,9 @@ const CATEGORY_SEO: Record<
   { title: string; description: string; h1: string; intro: string; faqs: Array<{ question: string; answer: string }> }
 > = {
   rings: {
-    title: "Diamond Rings Online India",
+    title: "Diamond Rings  ",
     description: "Shop diamond rings online in India: solitaire rings, gold bands and elegant designs, handcrafted and certified in Surat.",
-    h1: "Diamond Rings Online India",
+    h1: "Diamond Rings  ",
     intro: "Discover AURJA diamond and gold rings handcrafted in Surat for proposals, weddings and everyday milestones. Explore solitaire rings, refined bands and contemporary stackable designs in hallmark-quality gold. Every piece is selected for balance, comfort and lasting beauty, with detailed specifications and secure delivery across India.",
     faqs: [
       { question: "Do AURJA rings come with certification?", answer: "Applicable diamonds and metals are supplied with relevant quality documentation and specifications. Please review the individual product details for exact certification." },
@@ -34,9 +34,9 @@ const CATEGORY_SEO: Record<
     ],
   },
   earrings: {
-    title: "Diamond Earrings Online India",
+    title: "Diamond Earrings  ",
     description: "Shop diamond earrings online in India, including certified studs, drops and hoops handcrafted in Surat.",
-    h1: "Diamond Earrings Online India",
+    h1: "Diamond Earrings  ",
     intro: "Explore diamond and gold earrings designed for effortless everyday wear and memorable occasions. The collection includes diamond studs, graceful drops and modern hoops crafted in Surat. Detailed metal, stone and size information helps you compare each pair, while hallmarking and diamond certification provide added confidence.",
     faqs: [
       { question: "Are the earrings suitable for daily wear?", answer: "Many lightweight designs suit regular wear. Check the specifications and follow the care instructions for the chosen pair." },
@@ -45,10 +45,10 @@ const CATEGORY_SEO: Record<
     ],
   },
   pendants: {
-    title: "Diamond Pendants Online India",
+    title: "Diamond Pendants  ",
     description: "Discover diamond pendants and gold pendants online in India, thoughtfully handcrafted in Surat.",
-    h1: "Diamond Pendants Online India",
-    intro: "Find delicate diamond and gold pendants made to bring meaning to everyday jewellery. This collection includes modern charms, solitaire designs and keepsake pendants crafted with attention to proportion and finish. Browse metal purity, stone details and chain compatibility before choosing a piece for yourself or gifting it to someone special.",
+    h1: "Diamond Pendants  ",
+    intro: "Find delicate diamond and gold pendants made to bring meaning to everyday jewelry. This collection includes modern charms, solitaire designs and keepsake pendants crafted with attention to proportion and finish. Browse metal purity, stone details and chain compatibility before choosing a piece for yourself or gifting it to someone special.",
     faqs: [
       { question: "Are chains included with pendants?", answer: "Chain inclusion varies by product. The product page specifies whether a chain is included." },
       { question: "Can pendants be customised?", answer: "Selected designs may be adapted through a bespoke consultation with the Surat atelier." },
@@ -56,10 +56,10 @@ const CATEGORY_SEO: Record<
     ],
   },
   bracelets: {
-    title: "Gold Bracelets Online India",
+    title: "Gold Bracelets  ",
     description: "Shop gold bracelets online in India, including kadas, diamond bracelets and contemporary chains.",
-    h1: "Gold Bracelets Online India",
-    intro: "Browse hallmarked gold bracelets and diamond bracelets for refined everyday styling or celebrations. Discover slim chains, elegant kadas and statement cuffs crafted in Surat. Compare weight, metal purity, closure type and size details on each product page to find a comfortable, lasting addition to your jewellery wardrobe.",
+    h1: "Gold Bracelets  ",
+    intro: "Browse hallmarked gold bracelets and diamond bracelets for refined everyday styling or celebrations. Discover slim chains, elegant kadas and statement cuffs crafted in Surat. Compare weight, metal purity, closure type and size details on each product page to find a comfortable, lasting addition to your jewelry wardrobe.",
     faqs: [
       { question: "How do I choose the right bracelet size?", answer: "Measure around the wrist and allow comfortable movement. Product size details and our size guide provide further guidance." },
       { question: "Do you offer gold kadas?", answer: "Available gold kadas are listed in this category. Sign in or contact the atelier if you need help locating a specific style." },
@@ -67,9 +67,9 @@ const CATEGORY_SEO: Record<
     ],
   },
   necklaces: {
-    title: "Diamond Necklaces Online India",
+    title: "Diamond Necklaces  ",
     description: "Shop diamond necklaces online in India, with chokers, gold chains and statement designs.",
-    h1: "Diamond Necklaces Online India",
+    h1: "Diamond Necklaces  ",
     intro: "Explore diamond and gold necklaces created to elevate weddings, celebrations and everyday wardrobes. From delicate chains and chokers to standout gemstone pieces, each design reflects careful proportion and craftsmanship in Surat. Review length, weight, metal and stone details to choose a necklace that suits your neckline and occasion.",
     faqs: [
       { question: "Can I choose a necklace length?", answer: "Available lengths are listed on each product. If a size is not shown, contact the atelier for made-to-order options." },
@@ -78,25 +78,25 @@ const CATEGORY_SEO: Record<
     ],
   },
   men: {
-    title: "Men's Gold Jewellery India",
-    description: "Discover men's gold jewellery in India, including kadas, chains and contemporary diamond pieces.",
-    h1: "Men's Gold Jewellery India",
-    intro: "Discover men's gold jewellery with a confident, understated character. AURJA offers kadas, chains and considered diamond designs created for daily wear and milestone gifting. Each piece is presented with metal, weight and size specifications where available, helping you select jewellery that balances durability, comfort and personal style.",
+    title: "Men's Gold Jewelry India",
+    description: "Discover men's gold jewelry in India, including kadas, chains and contemporary diamond pieces.",
+    h1: "Men's Gold Jewelry India",
+    intro: "Discover men's gold jewelry with a confident, understated character. AURJA offers kadas, chains and considered diamond designs created for daily wear and milestone gifting. Each piece is presented with metal, weight and size specifications where available, helping you select jewelry that balances durability, comfort and personal style.",
     faqs: [
-      { question: "What men's jewellery is available?", answer: "The collection includes kadas, chains and selected diamond or gemstone pieces. Availability changes with the current range." },
-      { question: "Can men's jewellery be customised?", answer: "Custom size, finish and design options may be discussed with the Surat atelier." },
-      { question: "Do you ship men's jewellery across India?", answer: "Delivery availability and timelines are confirmed during checkout or enquiry." },
+      { question: "What men's jewelry is available?", answer: "The collection includes kadas, chains and selected diamond or gemstone pieces. Availability changes with the current range." },
+      { question: "Can men's jewelry be customized?", answer: "Custom size, finish and design options may be discussed with the Surat atelier." },
+      { question: "Do you ship men's jewelry across India?", answer: "Delivery availability and timelines are confirmed during checkout or enquiry." },
     ],
   },
   silver: {
-    title: "Sterling Silver Jewellery India",
-    description: "Shop sterling silver jewellery in India, including silver rings and pendants with modern finishes.",
-    h1: "Sterling Silver Jewellery India",
-    intro: "Shop versatile sterling silver jewellery for considered everyday styling. The AURJA silver collection includes rings, pendants and other modern pieces selected for finish and comfort. Check the product specifications for silver purity, stone details and dimensions, and follow the care guide to preserve shine and prevent tarnish.",
+    title: "Sterling Silver Jewelry India",
+    description: "Shop sterling silver jewelry in India, including silver rings and pendants with modern finishes.",
+    h1: "Sterling Silver Jewelry India",
+    intro: "Shop versatile sterling silver jewelry for considered everyday styling. The AURJA silver collection includes rings, pendants and other modern pieces selected for finish and comfort. Check the product specifications for silver purity, stone details and dimensions, and follow the care guide to preserve shine and prevent tarnish.",
     faqs: [
-      { question: "Is the jewellery made from sterling silver?", answer: "Applicable products are identified as sterling silver in their specifications." },
+      { question: "Is the jewelry made from sterling silver?", answer: "Applicable products are identified as sterling silver in their specifications." },
       { question: "How do I prevent silver tarnish?", answer: "Keep silver dry, store it in a soft pouch and avoid perfumes, chlorine and harsh cleaning chemicals." },
-      { question: "Can silver jewellery be returned?", answer: "Returns follow the published refund policy and must meet the stated eligibility conditions." },
+      { question: "Can silver jewelry be returned?", answer: "Returns follow the published refund policy and must meet the stated eligibility conditions." },
     ],
   },
 };
