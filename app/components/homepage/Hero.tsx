@@ -33,7 +33,7 @@ export function Hero({
           className="object-cover object-center"
         />
       )}
-      <HeroVideo />
+      <HeroVideo isIndiaStorefront={isIndiaStorefront} />
 
       <div
         aria-hidden="true"
