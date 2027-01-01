@@ -78,9 +78,9 @@ const CATEGORY_SEO: Record<
     ],
   },
   men: {
-    title: "Men's Gold Jewelry India",
+    title: "Men's Gold Jewelry",
     description: "Discover men's gold jewelry in India, including kadas, chains and contemporary diamond pieces.",
-    h1: "Men's Gold Jewelry India",
+    h1: "Men's Gold Jewelry",
     intro: "Discover men's gold jewelry with a confident, understated character. AURJA offers kadas, chains and considered diamond designs created for daily wear and milestone gifting. Each piece is presented with metal, weight and size specifications where available, helping you select jewelry that balances durability, comfort and personal style.",
     faqs: [
       { question: "What men's jewelry is available?", answer: "The collection includes kadas, chains and selected diamond or gemstone pieces. Availability changes with the current range." },
@@ -89,9 +89,9 @@ const CATEGORY_SEO: Record<
     ],
   },
   silver: {
-    title: "Sterling Silver Jewelry India",
+    title: "Sterling Silver Jewelry",
     description: "Shop sterling silver jewelry in India, including silver rings and pendants with modern finishes.",
-    h1: "Sterling Silver Jewelry India",
+    h1: "Sterling Silver Jewelry",
     intro: "Shop versatile sterling silver jewelry for considered everyday styling. The AURJA silver collection includes rings, pendants and other modern pieces selected for finish and comfort. Check the product specifications for silver purity, stone details and dimensions, and follow the care guide to preserve shine and prevent tarnish.",
     faqs: [
       { question: "Is the jewelry made from sterling silver?", answer: "Applicable products are identified as sterling silver in their specifications." },
@@ -106,7 +106,7 @@ export async function generateStaticParams() {
   return [
     ...allProfileSlugs().map((slug) => ({ slug })),
     ...categories
-      .filter((category) => CATEGORY_SEO[category.slug])
+      .filter((category) => category.slug)
       .map((category) => ({ slug: category.slug })),
   ];
 }
@@ -116,12 +116,38 @@ export async function generateMetadata({
 }: PageProps<"/[slug]">): Promise<Metadata> {
   const { slug } = await params;
   const profile = getProfile(slug);
+  const seo = CATEGORY_SEO[slug];
+  const category =
+    !profile && !seo
+      ? (await getStoreCategories()).find((item) => item.slug === slug)
+      : undefined;
+  if (!profile && category) {
+    const canShowProducts = await canViewProductCatalog();
+    const title =
+      category.meta_title?.trim() || `${category.name} Jewelry`;
+    const description =
+      category.meta_description?.trim() ||
+      category.description ||
+      `Discover handcrafted ${category.name.toLowerCase()} jewelry designed to be treasured for a lifetime.`;
+    return {
+      title: category.meta_title?.trim() ? { absolute: title } : title,
+      description,
+      robots: canShowProducts ? undefined : { index: false, follow: false },
+      alternates: { canonical: `/${slug}` },
+      openGraph: {
+        title,
+        description,
+        type: "website",
+        url: `/${slug}`,
+      },
+    };
+  }
+
   const canShowProducts = await canViewProductCatalog();
-  if (!canShowProducts && CATEGORY_SEO[slug]) {
+  if (!canShowProducts && seo) {
     return { robots: { index: false, follow: false } };
   }
 
-  const seo = CATEGORY_SEO[slug];
   if (!profile && seo) {
     return {
       title: seo.title,
@@ -156,35 +182,66 @@ export default async function BioPage({ params }: PageProps<"/[slug]">) {
   const { slug } = await params;
   const profile = getProfile(slug);
   const seo = CATEGORY_SEO[slug];
+  const category =
+    !profile && !seo
+      ? (await getStoreCategories()).find((item) => item.slug === slug)
+      : undefined;
   const canShowProducts = await canViewProductCatalog();
 
-  if (seo) {
+  if (seo || category) {
     const productPage = canShowProducts
       ? await getJewelryProductPage(
-          (await getStoreCategories()).find((item) => item.slug === slug)
-            ?.slug ?? slug,
+          category?.slug ?? slug,
           1,
         )
       : null;
-    const faqSchema = {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      mainEntity: seo.faqs.map((faq) => ({
-        "@type": "Question",
-        name: faq.question,
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: faq.answer,
-        },
-      })),
-    };
+    const title = seo?.h1 ?? category?.name ?? "";
+    const faqSchema = seo
+      ? {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          mainEntity: seo.faqs.map((faq) => ({
+            "@type": "Question",
+            name: faq.question,
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: faq.answer,
+            },
+          })),
+        }
+      : null;
+    const breadcrumbSchema = seo
+      ? {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            { "@type": "ListItem", position: 1, name: "Home", item: `${site.url}/` },
+            { "@type": "ListItem", position: 2, name: title, item: `${site.url}/${slug}` },
+          ],
+        }
+      : null;
+
     return (
       <>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+        {faqSchema && (
+          <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+        )}
+        {breadcrumbSchema && (
+          <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+        )}
         <main className="mx-auto w-full max-w-[1500px] flex-1 px-4 pb-20 pt-8 sm:px-6 lg:px-10">
+          <nav aria-label="Breadcrumb" className="mb-7 flex items-center gap-3 text-[10px] uppercase tracking-[0.28em] text-neutral-500">
+            <Link href="/" className="transition-colors hover:text-gold-link">Home</Link>
+            <span className="text-neutral-300">&gt;</span>
+            <span className="text-neutral-700">{title}</span>
+          </nav>
           <header className="mb-7 max-w-3xl">
-            <h1 className="font-display text-3xl leading-tight text-neutral-900 sm:text-4xl">{seo.h1}</h1>
-            <p className="mt-4 text-sm leading-7 text-neutral-600 sm:text-base">{seo.intro}</p>
+            <h1 className="font-display text-3xl leading-tight text-neutral-900 sm:text-4xl">{title}</h1>
+            <p className="mt-4 text-sm leading-7 text-neutral-600 sm:text-base">
+              {seo?.intro ??
+                category?.description ??
+                `Discover handcrafted ${title.toLowerCase()} jewelry designed to be treasured for a lifetime.`}
+            </p>
           </header>
           {productPage ? (
             <ProductGrid
@@ -198,19 +255,21 @@ export default async function BioPage({ params }: PageProps<"/[slug]">) {
           ) : (
             <StoreAvailabilityNotice />
           )}
-          <section className="mx-auto mt-16 max-w-3xl border-t border-neutral-200 pt-10">
-            <h2 className="font-display text-2xl text-neutral-900">Frequently asked questions</h2>
-            <div className="mt-6 divide-y divide-neutral-200 border-y border-neutral-200">
-              {seo.faqs.map((faq) => (
-                <details key={faq.question} className="group py-5">
-                  <summary className="cursor-pointer list-none font-medium text-neutral-800">
-                    {faq.question}
-                  </summary>
-                  <p className="mt-3 text-sm leading-6 text-neutral-600">{faq.answer}</p>
-                </details>
-              ))}
-            </div>
-          </section>
+          {seo && (
+            <section className="mx-auto mt-16 max-w-3xl border-t border-neutral-200 pt-10">
+              <h2 className="font-display text-2xl text-neutral-900">Frequently asked questions</h2>
+              <div className="mt-6 divide-y divide-neutral-200 border-y border-neutral-200">
+                {seo.faqs.map((faq) => (
+                  <details key={faq.question} className="group py-5">
+                    <summary className="cursor-pointer list-none font-medium text-neutral-800">
+                      {faq.question}
+                    </summary>
+                    <p className="mt-3 text-sm leading-6 text-neutral-600">{faq.answer}</p>
+                  </details>
+                ))}
+              </div>
+            </section>
+          )}
         </main>
         <SiteFooter />
       </>
