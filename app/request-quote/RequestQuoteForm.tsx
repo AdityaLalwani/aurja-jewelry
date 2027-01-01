@@ -41,7 +41,7 @@ export function RequestQuoteForm() {
   return (
     <form
       onSubmit={handleSubmit}
-      className="mt-8 grid gap-5 rounded-2xl border border-stone-200 bg-white p-5 sm:grid-cols-2 sm:p-8"
+      className="mt-5 grid gap-5 rounded-2xl border border-stone-200 bg-white p-5 sm:grid-cols-2 sm:p-8"
     >
       <div>
         <label htmlFor="rfq-company" className="text-sm font-medium text-stone-800">

@@ -51,7 +51,7 @@ const CATEGORY_SEO: Record<
     intro: "Find delicate diamond and gold pendants made to bring meaning to everyday jewelry. This collection includes modern charms, solitaire designs and keepsake pendants crafted with attention to proportion and finish. Browse metal purity, stone details and chain compatibility before choosing a piece for yourself or gifting it to someone special.",
     faqs: [
       { question: "Are chains included with pendants?", answer: "Chain inclusion varies by product. The product page specifies whether a chain is included." },
-      { question: "Can pendants be customised?", answer: "Selected designs may be adapted through a bespoke consultation with the Surat atelier." },
+      { question: "Can pendants be customized?", answer: "Selected designs may be adapted through a bespoke consultation with the Surat atelier." },
       { question: "How should I care for a diamond pendant?", answer: "Store it separately, avoid harsh chemicals and clean gently with a soft cloth and mild soap solution." },
     ],
   },

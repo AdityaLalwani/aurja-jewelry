@@ -76,7 +76,7 @@ export const refundPolicy: InformationDocument = {
     {
       heading: "Before placing an order",
       paragraphs: [
-        "Please review the product description, materials, size and any customisation details before confirming an order. For a custom piece, make sure the design, specifications and quotation are clear before you approve the work.",
+        "Please review the product description, materials, size and any customization details before confirming an order. For a custom piece, make sure the design, specifications and quotation are clear before you approve the work.",
       ],
     },
     {
@@ -218,9 +218,9 @@ export const termsAndConditions: InformationDocument = {
 
 export const frequentlyAskedQuestions: InformationDocument = {
   eyebrow: "A few helpful answers",
-  title: "Jewellery and Trade FAQs",
+  title: "Jewelry and Trade FAQs",
   intro:
-    "Find answers about AURJA jewellery, custom work and trade manufacturing. Contact our atelier if you need help with a specific requirement.",
+    "Find answers about AURJA jewelry, custom work and trade manufacturing. Contact our atelier if you need help with a specific requirement.",
   questions: [
     {
       question: "Can you create jewelry from my design?",
@@ -262,14 +262,14 @@ export const frequentlyAskedQuestions: InformationDocument = {
         "No. AURJA has no fixed minimum order quantity. Order quantities, sample requirements and lead times are discussed and agreed for each customer requirement after the designs and specifications have been reviewed.",
     },
     {
-      question: "Does AURJA offer private-label and OEM jewellery manufacturing?",
+      question: "Does AURJA offer private-label and OEM jewelry manufacturing?",
       answer:
-        "Yes. AURJA works with jewellers, showrooms and jewellery brands on private-label and OEM diamond jewellery. Share your brief, materials, quantities and target market so the team can review the scope and confirm what can be offered for your project.",
+        "Yes. AURJA works with jewelers, showrooms and jewelry brands on private-label and OEM diamond jewelry. Share your brief, materials, quantities and target market so the team can review the scope and confirm what can be offered for your project.",
     },
     {
       question: "Does AURJA work with natural and lab-grown diamonds?",
       answer:
-        "AURJA makes jewellery with both natural and lab-grown diamonds. Lab-grown diamond jewellery is clearly identified as laboratory-grown on the certificate and invoice. Diamond type and specifications are confirmed for each piece and order.",
+        "AURJA makes jewelry with both natural and lab-grown diamonds. Lab-grown diamond jewelry is clearly identified as laboratory-grown on the certificate and invoice. Diamond type and specifications are confirmed for each piece and order.",
     },
     {
       question: "Which gold purities can trade buyers request?",

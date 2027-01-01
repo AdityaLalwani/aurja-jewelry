@@ -14,15 +14,18 @@ import { imageKitLoader, normalizeImageSource } from "@/lib/imagekit";
 const ICON_LINK_CLASS =
   "relative rounded-full border border-neutral-300 p-1.5 text-neutral-600 transition-colors hover:border-neutral-900 hover:text-neutral-900 sm:p-2";
 
-const TRADE_MENU_LINKS = [
+const TRADE_SERVICE_LINKS = [
   { label: "Wholesale", href: "/wholesale" },
   { label: "Manufacturing", href: "/manufacturing" },
   { label: "Private label", href: "/private-label" },
-  { label: "Custom jewellery", href: "/custom-jewellery-manufacturing" },
+  { label: "Custom jewelry", href: "/custom-jewellery-manufacturing" },
   { label: "Manufacturing process", href: "/manufacturing-process" },
   { label: "Export", href: "/export" },
-  { label: "Trade catalogue", href: "/trade-catalogue" },
   { label: "Quality & certifications", href: "/quality-certifications" },
+];
+
+const TRADE_MENU_LINKS = [
+  { label: "Trade Catalogue", href: "/trade-catalogue" },
   { label: "About AURJA", href: "/about" },
 ];
 
@@ -82,6 +85,7 @@ export function SiteHeader({
   const isHomePage = pathname === "/";
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [tradeServicesExpanded, setTradeServicesExpanded] = useState(true);
   const [expandedCategoryId, setExpandedCategoryId] = useState<string | null>(
     null,
   );
@@ -172,7 +176,7 @@ export function SiteHeader({
         <div className="bg-stone-950 px-4 py-2 text-center text-[10px] font-medium uppercase tracking-[0.2em] text-amber-100 sm:text-xs">
           {isIndiaStorefront
             ? "Fine jewelry, shaped for stories"
-            : "Jewellery manufacturing for jewellers and brands"}
+            : "Jewelry manufacturing for jewelers and brands"}
         </div>
       )}
       <header
@@ -181,9 +185,9 @@ export function SiteHeader({
             ? `fixed inset-x-0 top-0 z-40 border-b backdrop-blur-md transition-[background-color,border-color,color,box-shadow] duration-300 ${
                 overVideo
                   ? "border-white/20 bg-stone-950/15 text-white"
-                  : "border-neutral-200/80 bg-white/95 text-neutral-900 shadow-sm"
+                  : "border-amber-900/15 bg-[#f6f0e5]/95 text-neutral-900 shadow-sm"
               }`
-            : "sticky top-0 z-20 border-b border-neutral-200/80 bg-cream/90 backdrop-blur"
+            : "sticky top-0 z-20 border-b border-amber-900/15 bg-[#f6f0e5]/95 backdrop-blur"
         }
       >
         <div className="relative mx-auto flex max-w-7xl items-center justify-between gap-2 px-3 py-3 sm:gap-4 sm:px-6 sm:py-4">
@@ -252,14 +256,18 @@ export function SiteHeader({
 
           <div className="flex shrink-0 items-center gap-0.5 sm:gap-2">
             <Link
-              href={isIndiaStorefront ? "/wholesale" : "/request-quote"}
+              href={
+                isIndiaStorefront
+                  ? "/wholesale"
+                  : "/request-quote#quote-form"
+              }
               className={`hidden rounded-full px-3 py-2 text-[10px] font-medium uppercase tracking-[0.14em] transition-colors lg:inline-flex ${
                 overVideo
                   ? "text-white hover:bg-white/10"
                   : "text-neutral-700 hover:bg-neutral-100 hover:text-neutral-950"
               }`}
             >
-              {isIndiaStorefront ? "For Jewellers" : "Request a Quote"}
+              {isIndiaStorefront ? "For Jewelers" : "Request a Quote"}
             </Link>
             {isIndiaStorefront ? (
               <Link href="/search" aria-label="Search" className={iconLinkClass}>
@@ -443,7 +451,7 @@ export function SiteHeader({
                 }
               >
                 <p className="text-[10px] font-medium uppercase tracking-[0.2em] text-neutral-500">
-                  {isIndiaStorefront ? "Explore" : "For jewellers and brands"}
+                  {isIndiaStorefront ? "Explore" : "For jewelers and brands"}
                 </p>
                 <ul className="divide-y divide-neutral-200">
                   {isIndiaStorefront
@@ -520,17 +528,64 @@ export function SiteHeader({
                       </li>
                     );
                     })
-                    : TRADE_MENU_LINKS.map((link) => (
-                        <li key={link.href} className="py-3">
-                          <Link
-                            href={link.href}
-                            onClick={() => setMobileMenuOpen(false)}
-                            className="block py-1 font-display text-xl uppercase tracking-[0.04em] text-neutral-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold"
+                    : (
+                      <>
+                        <li className="py-3">
+                          <button
+                            type="button"
+                            aria-expanded={tradeServicesExpanded}
+                            aria-controls="trade-service-links"
+                            onClick={() =>
+                              setTradeServicesExpanded((expanded) => !expanded)
+                            }
+                            className="flex w-full items-center justify-between py-1 text-left font-display text-xl uppercase tracking-[0.04em] text-neutral-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold"
                           >
-                            {link.label}
-                          </Link>
+                            Services
+                            <svg
+                              viewBox="0 0 24 24"
+                              fill="none"
+                              stroke="currentColor"
+                              strokeWidth="1.5"
+                              className={`h-5 w-5 shrink-0 transition-transform ${
+                                tradeServicesExpanded ? "rotate-180" : ""
+                              }`}
+                              aria-hidden="true"
+                            >
+                              <path d="m6 9 6 6 6-6" />
+                            </svg>
+                          </button>
+                          <ul
+                            id="trade-service-links"
+                            className={`mt-3 space-y-3 border-l border-neutral-300 pl-4 ${
+                              tradeServicesExpanded ? "" : "hidden"
+                            }`}
+                          >
+                            {TRADE_SERVICE_LINKS.map((link) => (
+                              <li key={link.href}>
+                                <Link
+                                  href={link.href}
+                                  onClick={() => setMobileMenuOpen(false)}
+                                  className="block text-sm text-neutral-700 transition-colors hover:text-amber-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold"
+                                >
+                                  {link.label}
+                                </Link>
+                              </li>
+                            ))}
+                          </ul>
                         </li>
-                      ))}
+                        {TRADE_MENU_LINKS.map((link) => (
+                          <li key={link.href} className="py-3">
+                            <Link
+                              href={link.href}
+                              onClick={() => setMobileMenuOpen(false)}
+                              className="block py-1 font-display text-xl uppercase tracking-[0.04em] text-neutral-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold"
+                            >
+                              {link.label}
+                            </Link>
+                          </li>
+                        ))}
+                      </>
+                    )}
                   {isIndiaStorefront ? (
                     <>
                       <li className="py-3">
@@ -557,7 +612,7 @@ export function SiteHeader({
                           onClick={() => setMobileMenuOpen(false)}
                           className="block py-1 font-display text-xl uppercase tracking-[0.04em] text-neutral-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold"
                         >
-                          For Jewellers and Brands
+                          For Jewelers and Brands
                         </Link>
                       </li>
                     </>
@@ -633,14 +688,14 @@ export function SiteHeader({
                   Start a conversation
                 </p>
                 <h2 className="mt-2 font-display text-xl text-stone-900">
-                  Have a jewellery brief?
+                  Have a jewelry brief?
                 </h2>
                 <p className="mt-2 text-sm leading-6 text-stone-600">
                   Share your design, quantity and market requirements with our
                   team.
                 </p>
                 <Link
-                  href="/request-quote"
+                  href="/request-quote#quote-form"
                   onClick={() => setMobileMenuOpen(false)}
                   className="mt-4 inline-flex h-11 items-center justify-center rounded-full bg-stone-900 px-6 text-xs font-medium uppercase tracking-[0.15em] text-white transition-colors hover:bg-amber-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-600/60"
                 >

@@ -9,7 +9,7 @@ import { founderBio } from "@/lib/trade-content";
 export const metadata: Metadata = {
   title: { absolute: "Akshat Modi | Founder and Director of AURJA" },
   description:
-    "Meet Akshat Modi, Founder and Director of AURJA, a diamond jewellery manufacturer based at Surat Diamond Bourse in India.",
+    "Meet Akshat Modi, Founder and Director of AURJA, a diamond jewelry manufacturer based at Surat Diamond Bourse in India.",
   alternates: { canonical: "/akshat-modi" },
 };
 
@@ -59,7 +59,7 @@ export default function AkshatModiPage() {
                   {founderBio}
                 </p>
                 <Link
-                  href="/request-quote"
+                  href="/request-quote#quote-form"
                   className="mt-8 inline-flex min-h-12 items-center justify-center rounded-full bg-amber-100 px-6 text-xs font-medium uppercase tracking-[0.16em] text-stone-950 transition-colors hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-200"
                 >
                   Connect with AURJA
@@ -102,7 +102,7 @@ export default function AkshatModiPage() {
             <a href={`https://instagram.com/${site.instagram}`} className="text-amber-900 underline underline-offset-4">
               Instagram
             </a>
-            <Link href="/request-quote" className="text-amber-900 underline underline-offset-4">
+            <Link href="/request-quote#quote-form" className="text-amber-900 underline underline-offset-4">
               Request a trade quote
             </Link>
             <a href={site.contact.mapsUrl} className="text-amber-900 underline underline-offset-4">

@@ -4,12 +4,12 @@ import { tradeImages } from "@/lib/trade-images";
 import { ArrowRightIcon } from "../icons";
 import { SectionHeading } from "./SectionHeading";
 
-const services = [
+export const tradeServices = [
   {
     number: "01",
     title: "Wholesale",
     description:
-      "Jewellery supply for jewellers, showrooms and established brands.",
+      "Jewelry supply for jewelers, showrooms and established brands.",
     href: "/wholesale",
     image: tradeImages.tennisBracelet,
   },
@@ -17,7 +17,7 @@ const services = [
     number: "02",
     title: "OEM manufacturing",
     description:
-      "Develop and produce jewellery around your designs and specifications.",
+      "Develop and produce jewelry around your designs and specifications.",
     href: "/manufacturing",
     image: tradeImages.diamondRing,
   },
@@ -25,7 +25,7 @@ const services = [
     number: "03",
     title: "Private label",
     description:
-      "Explore jewellery development under your own brand, scoped to your brief.",
+      "Explore jewelry development under your own brand, scoped to your brief.",
     href: "/private-label",
     image: tradeImages.diamondStudsNeutral,
   },
@@ -35,7 +35,23 @@ const services = [
     description:
       "Discuss destination, shipping and order terms with our trade team.",
     href: "/export",
-    image: tradeImages.necklaceModel,
+    image: tradeImages.diamondStudsRed,
+  },
+  {
+    number: "05",
+    title: "Custom jewelry",
+    description:
+      "Develop jewelry from your design references, drawings and specifications.",
+    href: "/custom-jewellery-manufacturing",
+    image: tradeImages.braceletWorn,
+  },
+  {
+    number: "06",
+    title: "Manufacturing process",
+    description:
+      "Understand how briefs, samples, approvals and dispatch are agreed.",
+    href: "/manufacturing-process",
+    image: "/ringsetting.webp",
   },
 ];
 
@@ -49,11 +65,11 @@ export function TradeServicesSection() {
         <SectionHeading
           eyebrow="Trade services"
           title="A manufacturing partner for your next collection"
-          description="From wholesale sourcing to private-label and OEM projects, discuss a jewellery requirement shaped around your business."
+          description="From wholesale sourcing to private-label and OEM projects, discuss a jewelry requirement shaped around your business."
         />
 
         <div className="mt-10 grid gap-5 sm:mt-14 sm:grid-cols-2 lg:grid-cols-4">
-          {services.map((service) => (
+          {tradeServices.slice(0, 4).map((service) => (
             <Link
               key={service.href}
               href={service.href}
@@ -86,6 +102,15 @@ export function TradeServicesSection() {
               </div>
             </Link>
           ))}
+        </div>
+        <div className="mt-8 flex justify-center sm:mt-10">
+          <Link
+            href="/services"
+            className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-stone-300 px-7 text-xs font-medium uppercase tracking-[0.16em] text-stone-800 transition-colors hover:border-amber-700 hover:bg-amber-50 hover:text-amber-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-600/60"
+          >
+            View all services
+            <ArrowRightIcon className="h-4 w-4" />
+          </Link>
         </div>
       </div>
     </section>

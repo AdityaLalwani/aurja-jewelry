@@ -15,7 +15,7 @@ const SECTION_SPACING = "mt-12";
 const SECTION_CONTENT_SPACING = "mt-6";
 const SECTION_HEADING_CLASS =
   "font-display text-base font-normal text-neutral-700";
-const PLACEHOLDER_TERMS = ["necklace", "diamond jewellery", "rings", "SKU"];
+const PLACEHOLDER_TERMS = ["necklace", "diamond jewelry", "rings", "SKU"];
 type SearchPreviewProduct = Pick<
   JewelryProductCard,
   "name" | "slug" | "images"

@@ -549,18 +549,6 @@ body.frame-film-header-hidden .site-header-shell {
   letter-spacing: 0;
 }
 
-.home-page .home-visit > div {
-  border-radius: 0;
-  background: transparent;
-  box-shadow: none;
-  padding: 2.5rem 0;
-}
-
-.home-page .home-visit > div > span {
-  border-radius: 0;
-  background: var(--background);
-}
-
 .home-page + footer {
   background: #282826;
 }
