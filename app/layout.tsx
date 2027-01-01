@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     template: `%s | ${site.name}`,
   },
   description:
-    "Shop certified diamond and hallmarked gold jewellery handcrafted in Surat. Rings, earrings, pendants, bracelets and custom designs.",
+    "Shop certified diamond and hallmarked gold jewelry handcrafted in Surat. Rings, earrings, pendants, bracelets and custom designs.",
   applicationName: site.name,
   icons: {
     icon: [

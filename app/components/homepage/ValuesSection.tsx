@@ -58,7 +58,7 @@ export function ValuesSection() {
     >
       <svg
         aria-hidden
-        className="pointer-events-none absolute inset-0 h-full w-full"
+        className="pointer-events-none absolute inset-x-0 top-8 h-[calc(100%+2rem)] w-full"
         preserveAspectRatio="xMidYMid slice"
         viewBox="0 0 1440 760"
       >

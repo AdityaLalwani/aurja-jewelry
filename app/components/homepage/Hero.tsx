@@ -16,7 +16,7 @@ export function Hero({
     : { label: "Explore manufacturing", href: "/manufacturing" };
   const secondaryCta = isIndiaStorefront
     ? hero.secondaryCta
-    : { label: "Request a quote", href: "/request-quote" };
+    : { label: "Request a quote", href: "/request-quote#quote-form" };
 
   return (
     <section
@@ -51,10 +51,10 @@ export function Hero({
       <div className="relative z-10 mx-auto w-full max-w-7xl px-6 pb-24 pt-36 sm:px-10 sm:pb-28 lg:px-12">
         <div className="max-w-2xl motion-safe:animate-fade-up">
           <p className="text-xs font-medium uppercase tracking-[0.28em] text-amber-100 sm:text-sm">
-            {isIndiaStorefront ? hero.tagline : "For jewellers and brands"}
+            {isIndiaStorefront ? hero.tagline : "For jewelers and brands"}
           </p>
           <h1 className="mt-5 font-display text-5xl font-medium leading-[0.98] tracking-[-0.035em] text-white sm:text-7xl lg:text-8xl">
-            {isIndiaStorefront ? hero.constantWord : "Jewellery"}
+            {isIndiaStorefront ? hero.constantWord : "Jewelry"}
             {isIndiaStorefront ? (
               <span className="hero-tagline-rotator mt-2 block font-display text-3xl font-normal italic tracking-normal text-amber-100 sm:text-5xl lg:text-6xl">
                 <span aria-hidden="true" className="hero-tagline-rotator__phrase">

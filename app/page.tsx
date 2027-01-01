@@ -18,10 +18,10 @@ import { getIsIndiaStorefront } from "@/lib/storefront-region";
 export const metadata: Metadata = {
   title: {
     absolute:
-      "AURJA | Diamond Jewellery Manufacturer & Wholesale Supplier in Surat, India",
+      "AURJA | Diamond Jewelry Manufacturer & Wholesale Supplier in Surat, India",
   },
   description:
-    "AURJA is a diamond jewellery manufacturer and wholesale supplier in Surat, India, offering private label and OEM manufacturing for jewellers and brands.",
+    "AURJA is a diamond jewelry manufacturer and wholesale supplier in Surat, India, offering private label and OEM manufacturing for jewelers and brands.",
   alternates: {
     canonical: `${site.url}/`,
   },
@@ -80,7 +80,7 @@ export default async function HomePage() {
     "@type": "WebSite",
     "@id": `${site.url}/#website`,
     name: "AURJA",
-    alternateName: ["Aurja", "AURJA Diamond Jewellery"],
+    alternateName: ["Aurja", "AURJA Diamond Jewelry"],
     url: `${site.url}/`,
   };
 
@@ -95,14 +95,14 @@ export default async function HomePage() {
           <div className="mx-auto grid max-w-7xl gap-8 px-5 py-14 sm:px-8 sm:py-18 md:grid-cols-[1fr_auto] md:items-center">
             <div className="max-w-3xl">
               <p className="text-xs font-medium uppercase tracking-[0.3em] text-amber-700">
-                For jewellers and brands
+                For jewelers and brands
               </p>
               <h2 className="mt-3 font-display text-3xl font-medium text-stone-900 sm:text-4xl">
-                A flexible private-label and OEM jewellery partner
+                A flexible private label & OEM Jewelry partner.
               </h2>
               <p className="mt-4 text-sm leading-7 text-stone-600 sm:text-base">
                 Based in Surat, AURJA works with trade buyers on natural and
-                lab-grown diamond jewellery. There is no fixed minimum order
+                lab-grown diamond jewelry. There is no fixed minimum order
                 quantity; order size, samples and timelines are agreed for each
                 requirement.
               </p>

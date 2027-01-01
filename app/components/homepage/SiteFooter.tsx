@@ -40,9 +40,9 @@ export function SiteFooter() {
     <footer className="relative overflow-hidden bg-[#120f0d] text-stone-200">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(245,197,130,0.16),transparent_38%)]" />
 
-      <div className="relative mx-auto max-w-7xl px-5 py-10 sm:px-8 sm:py-14 lg:px-10">
-        <div className="rounded-[30px] border border-white/10 bg-[#1b1714]/90 p-5 shadow-[0_30px_80px_rgba(0,0,0,0.28)] backdrop-blur-sm sm:p-8 lg:p-10">
-          <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
+      <div className="relative mx-auto max-w-7xl px-5 py-6 sm:px-8 sm:py-8 lg:px-10">
+        <div className="rounded-[30px] border border-white/10 bg-[#1b1714]/90 p-4 shadow-[0_30px_80px_rgba(0,0,0,0.28)] backdrop-blur-sm sm:p-6 lg:p-7">
+          <div className="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
             <div className="max-w-xl">
               <Link
                 href="/"
@@ -91,15 +91,15 @@ export function SiteFooter() {
             </div>
           </div>
 
-          <div aria-hidden className="my-8 h-px bg-gradient-to-r from-transparent via-amber-200/30 to-transparent" />
+          <div aria-hidden className="my-5 h-px bg-gradient-to-r from-transparent via-amber-200/30 to-transparent" />
 
-          <div className="grid gap-6 sm:gap-8 md:grid-cols-2 lg:grid-cols-5">
+          <div className="grid gap-4 sm:gap-6 md:grid-cols-2 lg:grid-cols-5">
             {footer.linkColumns.map((column) => (
               <div key={column.heading}>
                 <h3 className="text-[0.7rem] font-medium uppercase tracking-[0.28em] text-amber-100/80">
                   {column.heading}
                 </h3>
-                <ul className="mt-4 flex flex-wrap gap-2 sm:flex-col sm:gap-3">
+                <ul className="mt-3 flex flex-wrap gap-2 sm:flex-col sm:gap-2">
                   {column.links.map((link) => (
                     <li key={link.label}>
                       <a
@@ -114,13 +114,13 @@ export function SiteFooter() {
               </div>
             ))}
           </div>
-          <p className="mt-8 text-xs leading-5 text-stone-400">
+          <p className="mt-5 text-xs leading-5 text-stone-400">
             AURJA is registered with GJEPC (Registration No.
             {" "}GJEPC/1030/7000108638/AM/I).
           </p>
         </div>
 
-        <div className="mt-6 flex flex-col items-center justify-between gap-3 rounded-full border border-white/10 bg-white/[0.02] px-4 py-3 text-xs text-stone-400 sm:flex-row sm:px-6">
+        <div className="mt-4 flex flex-col items-center justify-between gap-3 rounded-full border border-white/10 bg-white/[0.02] px-4 py-2 text-xs text-stone-400 sm:flex-row sm:px-6">
           <p>
             © {year} {site.name} · {site.tagline}
           </p>

@@ -6,9 +6,9 @@ import { frequentlyAskedQuestions } from "../content";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "Jewellery and Trade FAQs | AURJA" },
+  title: { absolute: "Jewelry and Trade FAQs | AURJA" },
   description:
-    "Answers for jewellery customers and trade buyers about AURJA's products, manufacturing, MOQ, materials, exports and custom work.",
+    "Answers for jewelry customers and trade buyers about AURJA's products, manufacturing, MOQ, materials, exports and custom work.",
   alternates: { canonical: "/faq" },
 };
 
@@ -43,9 +43,9 @@ export default function FAQPage() {
         </p>
         <div className="mt-5 flex flex-wrap gap-5 text-sm">
           <Link href="/wholesale" className="text-amber-900 underline underline-offset-4">
-            Wholesale for jewellers
+            Wholesale for jewelers
           </Link>
-          <Link href="/request-quote" className="text-amber-900 underline underline-offset-4">
+          <Link href="/request-quote#quote-form" className="text-amber-900 underline underline-offset-4">
             Request a quote
           </Link>
           <a

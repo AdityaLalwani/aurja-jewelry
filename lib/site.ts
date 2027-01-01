@@ -211,7 +211,7 @@ export const home: HomeConfig = {
   },
   nav: [
     { label: "Collection", href: "/products" },
-    { label: "For Jewellers", href: "/wholesale" },
+    { label: "For Jewelers", href: "/wholesale" },
     { label: "Our Story", href: "/story" },
     { label: "Blogs", href: "/blogs" },
     { label: "Contact", href: "/#visit" },
@@ -292,7 +292,7 @@ export const home: HomeConfig = {
         icon: "leaf",
         title: "Conscious by Choice",
         description:
-          "Beautiful jewellery comes with responsibility. We make thoughtful choices in sourcing, crafting and packaging, with sustainability in mind.",
+          "Beautiful jewelry comes with responsibility. We make thoughtful choices in sourcing, crafting and packaging, with sustainability in mind.",
       },
       {
         icon: "heart",
@@ -310,7 +310,7 @@ export const home: HomeConfig = {
         icon: "star",
         title: "Made to Last, Made to Matter",
         description:
-          "Thoughtfully designed and carefully crafted, our jewellery becomes part of your stories, milestones and memories for years to come.",
+          "Thoughtfully designed and carefully crafted, our jewelry becomes part of your stories, milestones and memories for years to come.",
       },
     ],
   },
@@ -359,7 +359,7 @@ export const home: HomeConfig = {
           { label: "Manufacturing", href: "/manufacturing" },
           { label: "Private Label", href: "/private-label" },
           { label: "Trade Catalogue", href: "/trade-catalogue" },
-          { label: "Request a Quote", href: "/request-quote" },
+          { label: "Request a Quote", href: "/request-quote#quote-form" },
         ],
       },
       {

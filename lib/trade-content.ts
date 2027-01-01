@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { site } from "@/lib/site";
 
 export const founderBio =
-  "Akshat Modi is the Founder and Director of AURJA, a diamond jewellery manufacturer based at the Surat Diamond Bourse in India. He founded AURJA in 2026 to give jewellers, showrooms and jewellery brands a flexible manufacturing partner. AURJA makes private label and OEM jewellery with natural and lab-grown diamonds, set in 9K, 10K, 14K and 18K gold, with IGI-graded stones and no fixed minimum order quantity. Akshat works with trade customers on designs, samples and timelines, and orders ship worldwide on terms agreed for each order. AURJA is registered with GST, Udyam/MSME and GJEPC.";
+  "Akshat Modi is the Founder and Director of AURJA, a diamond jewelry manufacturer based at the Surat Diamond Bourse in India. He founded AURJA in 2026 to give jewelers, showrooms and jewelry brands a flexible manufacturing partner. AURJA makes private label and OEM jewelry with natural and lab-grown diamonds, set in 9K, 10K, 14K and 18K gold, with IGI-graded stones and no fixed minimum order quantity. Akshat works with trade customers on designs, samples and timelines, and orders ship worldwide on terms agreed for each order. AURJA is registered with GST, Udyam/MSME and GJEPC.";
 
 export const gjepcRegistration = "GJEPC/1030/7000108638/AM/I";
 export const tradeContentLastModified = "2026-11-25";
@@ -41,18 +41,18 @@ type TradePageContent = {
 
 export const tradePages: Record<TradePageSlug, TradePageContent> = {
   wholesale: {
-    title: "Diamond Jewellery Wholesale Supplier in Surat | AURJA",
+    title: "Diamond Jewelry Wholesale Supplier in Surat | AURJA",
     description:
-      "AURJA works with jewellers, showrooms and brands on private-label and OEM diamond jewellery, with no fixed minimum order quantity.",
-    eyebrow: "For jewellers and brands",
-    heading: "Diamond jewellery wholesale, shaped around your brief",
+      "AURJA works with jewelers, showrooms and brands on private-label and OEM diamond jewelry, with no fixed minimum order quantity.",
+    eyebrow: "For jewelers and brands",
+    heading: "Diamond jewelry wholesale, shaped around your brief",
     intro:
-      "AURJA is a diamond jewellery manufacturer and wholesale supplier based at the Surat Diamond Bourse in India. We work with jewellers, showrooms and jewellery brands on private-label and OEM requirements. There is no fixed minimum order quantity; order size, samples and timelines are agreed for each customer requirement.",
+      "AURJA is a diamond jewelry manufacturer and wholesale supplier based at the Surat Diamond Bourse in India. We work with jewelers, showrooms and jewelry brands on private-label and OEM requirements. There is no fixed minimum order quantity; order size, samples and timelines are agreed for each customer requirement.",
     sections: [
       {
         heading: "A trade partner for your requirements",
         paragraphs: [
-          "We make diamond jewellery with natural and lab-grown diamonds in 9K, 10K, 14K and 18K gold. Share the product type, design references, metal and diamond specifications you need, and we will review what can be made for your brief.",
+          "We make diamond jewelry with natural and lab-grown diamonds in 9K, 10K, 14K and 18K gold. Share the product type, design references, metal and diamond specifications you need, and we will review what can be made for your brief.",
           "AURJA was founded in 2026. You work directly with the team on designs, samples, specifications and a written quotation for your requirement.",
         ],
       },
@@ -75,17 +75,17 @@ export const tradePages: Record<TradePageSlug, TradePageContent> = {
       { label: "Manufacturing capabilities", href: "/manufacturing" },
       { label: "Private label", href: "/private-label" },
       { label: "Trade catalogue", href: "/trade-catalogue" },
-      { label: "Request a quote", href: "/request-quote" },
+      { label: "Request a quote", href: "/request-quote#quote-form" },
     ],
   },
   manufacturing: {
-    title: "Diamond Jewellery Manufacturer in Surat, India | AURJA",
+    title: "Diamond Jewelry Manufacturer in Surat, India | AURJA",
     description:
-      "Explore AURJA's diamond jewellery manufacturing for trade buyers, including private-label and OEM work agreed to each customer brief.",
+      "Explore AURJA's diamond jewelry manufacturing for trade buyers, including private-label and OEM work agreed to each customer brief.",
     eyebrow: "Manufacturing",
-    heading: "Diamond jewellery manufacturing in Surat",
+    heading: "Diamond jewelry manufacturing in Surat",
     intro:
-      "AURJA is a Surat-based diamond jewellery manufacturer serving jewellers, showrooms and jewellery brands. We make natural and lab-grown diamond jewellery and take on private-label and OEM requirements. Each enquiry is reviewed against its design, materials, quantities and destination-market requirements.",
+      "AURJA is a Surat-based diamond jewelry manufacturer serving jewelers, showrooms and jewelry brands. We make natural and lab-grown diamond jewelry and take on private-label and OEM requirements. Each enquiry is reviewed against its design, materials, quantities and destination-market requirements.",
     sections: [
       {
         heading: "Materials and product requirements",
@@ -111,18 +111,18 @@ export const tradePages: Record<TradePageSlug, TradePageContent> = {
     ],
     related: [
       { label: "Manufacturing process", href: "/manufacturing-process" },
-      { label: "Custom jewellery manufacturing", href: "/custom-jewellery-manufacturing" },
+      { label: "Custom jewelry manufacturing", href: "/custom-jewellery-manufacturing" },
       { label: "Quality and certifications", href: "/quality-certifications" },
     ],
   },
   "private-label": {
-    title: "Private Label Diamond Jewellery Manufacturer | AURJA",
+    title: "Private Label Diamond Jewelry Manufacturer | AURJA",
     description:
-      "AURJA works with jewellery brands and showrooms on private-label diamond jewellery, with specifications and order terms agreed per project.",
+      "AURJA works with jewelry brands and showrooms on private-label diamond jewelry, with specifications and order terms agreed per project.",
     eyebrow: "Private label",
-    heading: "Private-label jewellery for brands and showrooms",
+    heading: "Private-label jewelry for brands and showrooms",
     intro:
-      "AURJA works with jewellery brands and showrooms that want to develop or source diamond jewellery under their own label. We make natural and lab-grown diamond jewellery in 9K, 10K, 14K and 18K gold. Design scope, quantities, samples, labelling and timelines are reviewed and agreed for each project.",
+      "AURJA works with jewelry brands and showrooms that want to develop or source diamond jewelry under their own label. We make natural and lab-grown diamond jewelry in 9K, 10K, 14K and 18K gold. Design scope, quantities, samples, labeling and timelines are reviewed and agreed for each project.",
     sections: [
       {
         heading: "A clear brief before production",
@@ -146,24 +146,24 @@ export const tradePages: Record<TradePageSlug, TradePageContent> = {
       },
     ],
     related: [
-      { label: "Wholesale for jewellers", href: "/wholesale" },
+      { label: "Wholesale for jewelers", href: "/wholesale" },
       { label: "Custom OEM manufacturing", href: "/custom-jewellery-manufacturing" },
-      { label: "Request a quote", href: "/request-quote" },
+      { label: "Request a quote", href: "/request-quote#quote-form" },
     ],
   },
   "custom-jewellery-manufacturing": {
-    title: "Custom Jewellery Manufacturing and OEM | AURJA Surat",
+    title: "Custom Jewelry Manufacturing and OEM | AURJA Surat",
     description:
-      "Discuss custom diamond jewellery and OEM manufacturing with AURJA in Surat. Project scope, samples, order size and timelines are agreed per brief.",
+      "Discuss custom diamond jewelry and OEM manufacturing with AURJA in Surat. Project scope, samples, order size and timelines are agreed per brief.",
     eyebrow: "Custom manufacturing",
-    heading: "OEM jewellery manufacturing for your brief",
+    heading: "OEM jewelry manufacturing for your brief",
     intro:
-      "AURJA works with jewellers, showrooms and jewellery brands on OEM diamond jewellery. Share your design references, drawings or specifications, and our team will review the requirement with you. Feasibility, samples, quantities, pricing and timelines are confirmed before an order is accepted.",
+      "AURJA works with jewelers, showrooms and jewelry brands on OEM diamond jewelry. Share your design references, drawings or specifications, and our team will review the requirement with you. Feasibility, samples, quantities, pricing and timelines are confirmed before an order is accepted.",
     sections: [
       {
         heading: "What to include in a custom brief",
         bullets: [
-          "The jewellery type, design references and intended use.",
+          "The jewelry type, design references and intended use.",
           "Metal purity and colour, natural or lab-grown diamond type, and any stone specifications.",
           "Required quantities, sample needs, target price and requested timeline.",
           "Destination country and any certificate, hallmarking or shipping requirements.",
@@ -185,17 +185,17 @@ export const tradePages: Record<TradePageSlug, TradePageContent> = {
     related: [
       { label: "Manufacturing process", href: "/manufacturing-process" },
       { label: "Private label", href: "/private-label" },
-      { label: "Request a quote", href: "/request-quote" },
+      { label: "Request a quote", href: "/request-quote#quote-form" },
     ],
   },
   "manufacturing-process": {
-    title: "Jewellery Manufacturing Process: Brief to Dispatch | AURJA",
+    title: "Jewelry Manufacturing Process: Brief to Dispatch | AURJA",
     description:
-      "See how AURJA reviews a jewellery brief, agrees specifications and samples, confirms an order, and coordinates production and dispatch.",
+      "See how AURJA reviews a jewelry brief, agrees specifications and samples, confirms an order, and coordinates production and dispatch.",
     eyebrow: "How we work",
     heading: "A clear process from brief to dispatch",
     intro:
-      "Every jewellery project is different. AURJA agrees the specifications, sample requirements, order size, payment terms and timeline with the customer before production. No standard lead time or fixed MOQ is promised; the plan is confirmed for each requirement.",
+      "Every jewelry project is different. AURJA agrees the specifications, sample requirements, order size, payment terms and timeline with the customer before production. No standard lead time or fixed MOQ is promised; the plan is confirmed for each requirement.",
     sections: [
       {
         heading: "The steps",
@@ -217,15 +217,15 @@ export const tradePages: Record<TradePageSlug, TradePageContent> = {
       },
     ],
     related: [
-      { label: "Request a quote", href: "/request-quote" },
+      { label: "Request a quote", href: "/request-quote#quote-form" },
       { label: "Quality and certifications", href: "/quality-certifications" },
       { label: "Export and shipping terms", href: "/export" },
     ],
   },
   export: {
-    title: "Diamond Jewellery Export and Shipping Terms | AURJA",
+    title: "Diamond Jewelry Export and Shipping Terms | AURJA",
     description:
-      "AURJA coordinates international jewellery orders worldwide. Shipping methods, couriers, incoterms, documents and payment terms are agreed per order.",
+      "AURJA coordinates international jewelry orders worldwide. Shipping methods, couriers, incoterms, documents and payment terms are agreed per order.",
     eyebrow: "International orders",
     heading: "Export and shipping, agreed order by order",
     intro:
@@ -257,17 +257,17 @@ export const tradePages: Record<TradePageSlug, TradePageContent> = {
     related: [
       { label: "Quality and certifications", href: "/quality-certifications" },
       { label: "Manufacturing process", href: "/manufacturing-process" },
-      { label: "Request a quote", href: "/request-quote" },
+      { label: "Request a quote", href: "/request-quote#quote-form" },
     ],
   },
   "trade-catalogue": {
-    title: "Trade Catalogue: Diamond Jewellery Designs | AURJA",
+    title: "Trade Catalogue: Diamond Jewelry Designs | AURJA",
     description:
       "Browse AURJA's published trade designs by SKU. Public listings omit prices; request a quote for design, metal, diamond and quantity-based terms.",
     eyebrow: "Trade catalogue",
     heading: "Published designs for trade enquiries",
     intro:
-      "Browse AURJA's currently published designs for jewellers, showrooms and brands. The public catalogue lists selected rings, earrings, bracelets and necklaces by SKU, without retail prices. Metal, diamond, customisation and private-label options are confirmed per design and order.",
+      "Browse AURJA's currently published designs for jewelers, showrooms and brands. The public catalogue lists selected rings, earrings, bracelets and necklaces by SKU, without retail prices. Metal, diamond, customization and private-label options are confirmed per design and order.",
     sections: [
       {
         heading: "Materials and pricing",
@@ -277,13 +277,13 @@ export const tradePages: Record<TradePageSlug, TradePageContent> = {
       },
     ],
     related: [
-      { label: "Request a trade quote", href: "/request-quote" },
+      { label: "Request a trade quote", href: "/request-quote#quote-form" },
       { label: "Private-label manufacturing", href: "/private-label" },
       { label: "Quality and certifications", href: "/quality-certifications" },
     ],
   },
   "quality-certifications": {
-    title: "Jewellery Quality and Certifications | AURJA",
+    title: "Jewelry Quality and Certifications | AURJA",
     description:
       "Read AURJA's approved information on GJEPC, GST and Udyam/MSME registration, IGI diamond grading, invoices and destination-market hallmarking.",
     eyebrow: "Quality and certifications",
@@ -302,7 +302,7 @@ export const tradePages: Record<TradePageSlug, TradePageContent> = {
         heading: "Diamond grading and disclosure",
         bullets: [
           "Diamonds are graded by IGI; the report number is listed with each piece. Other labs can be arranged for international markets.",
-          "Lab-grown diamond jewellery is clearly identified as laboratory-grown on the certificate and invoice.",
+          "Lab-grown diamond jewelry is clearly identified as laboratory-grown on the certificate and invoice.",
           "Metal purity and diamond type (natural or lab-grown) are stated on every invoice.",
         ],
       },
@@ -320,9 +320,9 @@ export const tradePages: Record<TradePageSlug, TradePageContent> = {
     ],
   },
   "request-quote": {
-    title: "Request a Diamond Jewellery Manufacturing Quote | AURJA",
+    title: "Request a Diamond Jewelry Manufacturing Quote | AURJA",
     description:
-      "Send AURJA your company, country, jewellery type, quantity, metal, diamond, target price and timeline requirements for a trade quotation.",
+      "Send AURJA your company, country, jewelry type, quantity, metal, diamond, target price and timeline requirements for a trade quotation.",
     eyebrow: "Request a quote",
     heading: "Tell us what you want to make",
     intro:
@@ -336,19 +336,19 @@ export const tradePages: Record<TradePageSlug, TradePageContent> = {
       },
     ],
     related: [
-      { label: "Wholesale for jewellers", href: "/wholesale" },
+      { label: "Wholesale for jewelers", href: "/wholesale" },
       { label: "Manufacturing capabilities", href: "/manufacturing" },
       { label: "Export information", href: "/export" },
     ],
   },
   "become-a-partner": {
-    title: "Become an AURJA Jewellery Manufacturing Partner",
+    title: "Become an AURJA Jewelry Manufacturing Partner",
     description:
-      "Jewellers, showrooms and brands can discuss private-label or OEM diamond jewellery manufacturing with AURJA in Surat.",
+      "Jewelers, showrooms and brands can discuss private-label or OEM diamond jewelry manufacturing with AURJA in Surat.",
     eyebrow: "Trade partnerships",
     heading: "Build a manufacturing relationship with AURJA",
     intro:
-      "AURJA partners with jewellers, showrooms and jewellery brands on private-label and OEM diamond jewellery. We are a startup founded in 2026, and we review each partnership directly with the buyer rather than making unverified claims about client numbers or production scale.",
+      "AURJA partners with jewelers, showrooms and jewelry brands on private-label and OEM diamond jewelry. We are a startup founded in 2026, and we review each partnership directly with the buyer rather than making unverified claims about client numbers or production scale.",
     sections: [
       {
         heading: "A practical start",
@@ -361,18 +361,18 @@ export const tradePages: Record<TradePageSlug, TradePageContent> = {
       {
         heading: "What we can discuss",
         paragraphs: [
-          "AURJA offers private-label and OEM work, natural and lab-grown diamond jewellery, no fixed MOQ and gold purities of 9K, 10K, 14K and 18K. Availability and arrangements are confirmed for the individual design and destination market.",
+          "AURJA offers private-label and OEM work, natural and lab-grown diamond jewelry, no fixed MOQ and gold purities of 9K, 10K, 14K and 18K. Availability and arrangements are confirmed for the individual design and destination market.",
         ],
       },
     ],
     related: [
       { label: "Wholesale", href: "/wholesale" },
       { label: "Private label", href: "/private-label" },
-      { label: "Request a quote", href: "/request-quote" },
+      { label: "Request a quote", href: "/request-quote#quote-form" },
     ],
   },
   "case-studies": {
-    title: "AURJA Jewellery Manufacturing Case Studies",
+    title: "AURJA Jewelry Manufacturing Case Studies",
     description:
       "AURJA does not publish customer case studies without written permission. Learn about the manufacturing process and how to discuss a project.",
     eyebrow: "Customer stories",
@@ -390,7 +390,7 @@ export const tradePages: Record<TradePageSlug, TradePageContent> = {
     related: [
       { label: "Manufacturing process", href: "/manufacturing-process" },
       { label: "Quality and certifications", href: "/quality-certifications" },
-      { label: "Request a quote", href: "/request-quote" },
+      { label: "Request a quote", href: "/request-quote#quote-form" },
     ],
   },
 };

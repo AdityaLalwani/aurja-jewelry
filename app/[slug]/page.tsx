@@ -51,7 +51,7 @@ const CATEGORY_SEO: Record<
     intro: "Find delicate diamond and gold pendants made to bring meaning to everyday jewelry. This collection includes modern charms, solitaire designs and keepsake pendants crafted with attention to proportion and finish. Browse metal purity, stone details and chain compatibility before choosing a piece for yourself or gifting it to someone special.",
     faqs: [
       { question: "Are chains included with pendants?", answer: "Chain inclusion varies by product. The product page specifies whether a chain is included." },
-      { question: "Can pendants be customised?", answer: "Selected designs may be adapted through a bespoke consultation with the Surat atelier." },
+      { question: "Can pendants be customized?", answer: "Selected designs may be adapted through a bespoke consultation with the Surat atelier." },
       { question: "How should I care for a diamond pendant?", answer: "Store it separately, avoid harsh chemicals and clean gently with a soft cloth and mild soap solution." },
     ],
   },
@@ -178,25 +178,10 @@ export default async function BioPage({ params }: PageProps<"/[slug]">) {
         },
       })),
     };
-    const breadcrumbSchema = {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: `${site.url}/` },
-        { "@type": "ListItem", position: 2, name: seo.h1, item: `${site.url}/${slug}` },
-      ],
-    };
-
     return (
       <>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
         <main className="mx-auto w-full max-w-[1500px] flex-1 px-4 pb-20 pt-8 sm:px-6 lg:px-10">
-          <nav aria-label="Breadcrumb" className="mb-7 flex items-center gap-3 text-[10px] uppercase tracking-[0.28em] text-neutral-500">
-            <Link href="/" className="transition-colors hover:text-gold-link">Home</Link>
-            <span className="text-neutral-300">&gt;</span>
-            <span className="text-neutral-700">{seo.h1}</span>
-          </nav>
           <header className="mb-7 max-w-3xl">
             <h1 className="font-display text-3xl leading-tight text-neutral-900 sm:text-4xl">{seo.h1}</h1>
             <p className="mt-4 text-sm leading-7 text-neutral-600 sm:text-base">{seo.intro}</p>
