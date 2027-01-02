@@ -3,21 +3,21 @@ import { SectionHeading } from "./SectionHeading";
 const steps = [
   {
     number: "01",
-    title: "Share your brief",
+    title: "Select a design",
     description:
-      "Send design references, specifications, quantities and your requested timeline.",
+      "Choose a published design and share its SKU, intended market and quantity.",
   },
   {
     number: "02",
-    title: "Review the scope",
+    title: "Specify your options",
     description:
-      "Discuss feasibility, materials, sample requirements and the details of your project.",
+      "Discuss available choices for metal, stones, dimensions and branding.",
   },
   {
     number: "03",
-    title: "Agree the order",
+    title: "Sample and approve",
     description:
-      "Confirm specifications, samples, pricing, payment terms and timeline in writing.",
+      "Confirm product details in writing and approve any agreed design preview or sample.",
   },
   {
     number: "04",

@@ -262,9 +262,9 @@ export const frequentlyAskedQuestions: InformationDocument = {
         "No. AURJA has no fixed minimum order quantity. Order quantities, sample requirements and lead times are discussed and agreed for each customer requirement after the designs and specifications have been reviewed.",
     },
     {
-      question: "Does AURJA offer private-label and OEM jewelry manufacturing?",
+      question: "Does AURJA offer private-label and ODM jewelry development and manufacturing?",
       answer:
-        "Yes. AURJA works with jewelers, showrooms and jewelry brands on private-label and OEM diamond jewelry. Share your brief, materials, quantities and target market so the team can review the scope and confirm what can be offered for your project.",
+        "Yes. AURJA works with jewelers, showrooms and jewelry brands on private-label and ODM diamond jewelry. Share your market, collection brief, design direction, quantities and target market so the team can develop and review the scope for your project.",
     },
     {
       question: "Does AURJA work with natural and lab-grown diamonds?",
