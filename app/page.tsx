@@ -21,7 +21,7 @@ export const metadata: Metadata = {
       "AURJA | Diamond Jewelry Manufacturer & Wholesale Supplier in Surat, India",
   },
   description:
-    "AURJA is a diamond jewelry manufacturer and wholesale supplier in Surat, India, offering private label and OEM manufacturing for jewelers and brands.",
+    "AURJA is a diamond jewelry manufacturer and wholesale supplier in Surat, India, offering private label and ODM development and manufacturing for jewelers and brands.",
   alternates: {
     canonical: `${site.url}/`,
   },
@@ -98,7 +98,7 @@ export default async function HomePage() {
                 For jewelers and brands
               </p>
               <h2 className="mt-3 font-display text-3xl font-medium text-stone-900 sm:text-4xl">
-                A flexible private label & OEM Jewelry partner.
+                A flexible private label & ODM jewelry partner.
               </h2>
               <p className="mt-4 text-sm leading-7 text-stone-600 sm:text-base">
                 Based in Surat, AURJA works with trade buyers on natural and

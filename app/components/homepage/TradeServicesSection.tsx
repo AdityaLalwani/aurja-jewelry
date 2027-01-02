@@ -15,9 +15,9 @@ export const tradeServices = [
   },
   {
     number: "02",
-    title: "OEM manufacturing",
+    title: "ODM manufacturing",
     description:
-      "Develop and produce jewelry around your designs and specifications.",
+      "Develop, sample and manufacture jewelry around your market and collection brief.",
     href: "/manufacturing",
     image: tradeImages.diamondRing,
   },
@@ -65,7 +65,7 @@ export function TradeServicesSection() {
         <SectionHeading
           eyebrow="Trade services"
           title="A manufacturing partner for your next collection"
-          description="From wholesale sourcing to private-label and OEM projects, discuss a jewelry requirement shaped around your business."
+          description="From wholesale sourcing to private-label and ODM projects, discuss a jewelry requirement shaped around your business."
         />
 
         <div className="mt-10 grid gap-5 sm:mt-14 sm:grid-cols-2 lg:grid-cols-4">

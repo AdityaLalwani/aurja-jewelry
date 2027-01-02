@@ -2,10 +2,10 @@ import type { Metadata } from "next";
 import { site } from "@/lib/site";
 
 export const founderBio =
-  "Akshat Modi is the Founder and Director of AURJA, a diamond jewelry manufacturer based at the Surat Diamond Bourse in India. He founded AURJA in 2026 to give jewelers, showrooms and jewelry brands a flexible manufacturing partner. AURJA makes private label and OEM jewelry with natural and lab-grown diamonds, set in 9K, 10K, 14K and 18K gold, with IGI-graded stones and no fixed minimum order quantity. Akshat works with trade customers on designs, samples and timelines, and orders ship worldwide on terms agreed for each order. AURJA is registered with GST, Udyam/MSME and GJEPC.";
+  "Akshat Modi is the Founder and Director of AURJA, a diamond jewelry manufacturer based at the Surat Diamond Bourse in India. He founded AURJA in 2026 to give jewelers, showrooms and jewelry brands a flexible manufacturing partner. AURJA offers private label and ODM jewelry with natural and lab-grown diamonds, set in 9K, 10K, 14K and 18K gold, with IGI-graded stones and no fixed minimum order quantity. Akshat works with trade customers on design development, samples and timelines, and orders ship worldwide on terms agreed for each order. AURJA is registered with GST, Udyam/MSME and GJEPC.";
 
 export const gjepcRegistration = "GJEPC/1030/7000108638/AM/I";
-export const tradeContentLastModified = "2026-11-25";
+export const tradeContentLastModified = "2027-01-01";
 
 export const tradePageSlugs = [
   "wholesale",
@@ -43,11 +43,11 @@ export const tradePages: Record<TradePageSlug, TradePageContent> = {
   wholesale: {
     title: "Diamond Jewelry Wholesale Supplier in Surat | AURJA",
     description:
-      "AURJA works with jewelers, showrooms and brands on private-label and OEM diamond jewelry, with no fixed minimum order quantity.",
+      "AURJA works with jewelers, showrooms and brands on private-label and ODM diamond jewelry, with no fixed minimum order quantity.",
     eyebrow: "For jewelers and brands",
     heading: "Diamond jewelry wholesale, shaped around your brief",
     intro:
-      "AURJA is a diamond jewelry manufacturer and wholesale supplier based at the Surat Diamond Bourse in India. We work with jewelers, showrooms and jewelry brands on private-label and OEM requirements. There is no fixed minimum order quantity; order size, samples and timelines are agreed for each customer requirement.",
+      "AURJA is a diamond jewelry manufacturer and wholesale supplier based at the Surat Diamond Bourse in India. We work with jewelers, showrooms and jewelry brands on private-label and ODM requirements. There is no fixed minimum order quantity; order size, samples and timelines are agreed for each customer requirement.",
     sections: [
       {
         heading: "A trade partner for your requirements",
@@ -81,11 +81,11 @@ export const tradePages: Record<TradePageSlug, TradePageContent> = {
   manufacturing: {
     title: "Diamond Jewelry Manufacturer in Surat, India | AURJA",
     description:
-      "Explore AURJA's diamond jewelry manufacturing for trade buyers, including private-label and OEM work agreed to each customer brief.",
+      "Explore AURJA's diamond jewelry manufacturing for trade buyers, including private-label and ODM work agreed to each customer brief.",
     eyebrow: "Manufacturing",
     heading: "Diamond jewelry manufacturing in Surat",
     intro:
-      "AURJA is a Surat-based diamond jewelry manufacturer serving jewelers, showrooms and jewelry brands. We make natural and lab-grown diamond jewelry and take on private-label and OEM requirements. Each enquiry is reviewed against its design, materials, quantities and destination-market requirements.",
+      "AURJA is a Surat-based diamond jewelry manufacturer serving jewelers, showrooms and jewelry brands. We make natural and lab-grown diamond jewelry and take on private-label and ODM requirements. Each enquiry is reviewed against its design direction, materials, quantities and destination-market requirements.",
     sections: [
       {
         heading: "Materials and product requirements",
@@ -103,7 +103,7 @@ export const tradePages: Record<TradePageSlug, TradePageContent> = {
       {
         heading: "Manufacturing arrangements",
         bullets: [
-          "Private-label and OEM requirements are discussed against your approved brief.",
+          "Private-label and ODM requirements are discussed against your approved brief.",
           "Specifications, sample approvals, price and payment terms are confirmed in writing for each order.",
           "Couriers, shipping method and incoterms are agreed per order according to availability.",
         ],
@@ -147,32 +147,39 @@ export const tradePages: Record<TradePageSlug, TradePageContent> = {
     ],
     related: [
       { label: "Wholesale for jewelers", href: "/wholesale" },
-      { label: "Custom OEM manufacturing", href: "/custom-jewellery-manufacturing" },
+      { label: "Custom ODM manufacturing", href: "/custom-jewellery-manufacturing" },
       { label: "Request a quote", href: "/request-quote#quote-form" },
     ],
   },
   "custom-jewellery-manufacturing": {
-    title: "Custom Jewelry Manufacturing and OEM | AURJA Surat",
+    title: "ODM Jewelry Development for Your Brand | AURJA Surat",
     description:
-      "Discuss custom diamond jewelry and OEM manufacturing with AURJA in Surat. Project scope, samples, order size and timelines are agreed per brief.",
+      "Explore AURJA's published jewelry designs for ODM. Discuss available material, stone, sizing and branding options, samples and order terms.",
     eyebrow: "Custom manufacturing",
-    heading: "OEM jewelry manufacturing for your brief",
+    heading: "ODM jewelry, adapted for your brand",
     intro:
-      "AURJA works with jewelers, showrooms and jewelry brands on OEM diamond jewelry. Share your design references, drawings or specifications, and our team will review the requirement with you. Feasibility, samples, quantities, pricing and timelines are confirmed before an order is accepted.",
+      "ODM typically starts with a manufacturer's existing design, which a brand can select and adapt to its product requirements. Browse AURJA's published trade designs and share the SKUs and changes you have in mind. We will confirm which options are feasible for each design, along with specifications, sample requirements and order terms before production.",
     sections: [
       {
-        heading: "What to include in a custom brief",
+        heading: "What to include in an ODM request",
         bullets: [
-          "The jewelry type, design references and intended use.",
-          "Metal purity and colour, natural or lab-grown diamond type, and any stone specifications.",
-          "Required quantities, sample needs, target price and requested timeline.",
-          "Destination country and any certificate, hallmarking or shipping requirements.",
+          "The catalogue SKU or design, jewelry type, intended customer and quantity.",
+          "Requested options, such as gold purity or colour, natural or lab-grown diamonds, stone details, ring size or chain length.",
+          "Any logo, hallmark, packaging or other brand requirements.",
+          "Your sample needs, requested timeline and destination country.",
+          "Any market-specific certificate, hallmarking or shipping requirements.",
         ],
       },
       {
-        heading: "From specification to approved order",
+        heading: "From selected design to approved order",
         paragraphs: [
-          "We assess the brief and confirm the scope we can support. Any development or sample work, final specifications, price and payment terms are agreed in writing. Production starts only after the required details and approvals are confirmed.",
+          "A catalogue image is a starting reference, not a complete product specification. Confirm the agreed metal, stones, dimensions and other product details in writing. If a requested change needs a CAD or 3D review, ask our team to confirm the available development steps; approve any design preview and required sample before production begins. Final specifications, sample arrangements, payment terms and timeline are recorded for the order.",
+        ],
+      },
+      {
+        heading: "Branding and design exclusivity",
+        paragraphs: [
+          "Brand marks and other labeling requirements are reviewed for the design and destination market. Do not assume a published design is exclusive to your brand. If exclusivity or design ownership is important to your project, discuss and document the arrangement with AURJA before confirming the order.",
         ],
       },
       {
@@ -189,30 +196,31 @@ export const tradePages: Record<TradePageSlug, TradePageContent> = {
     ],
   },
   "manufacturing-process": {
-    title: "Jewelry Manufacturing Process: Brief to Dispatch | AURJA",
+    title: "ODM Jewelry Manufacturing Process: Design to Dispatch | AURJA",
     description:
-      "See how AURJA reviews a jewelry brief, agrees specifications and samples, confirms an order, and coordinates production and dispatch.",
+      "See how AURJA reviews a published ODM design, confirms requested specifications and samples, and coordinates production and dispatch.",
     eyebrow: "How we work",
-    heading: "A clear process from brief to dispatch",
+    heading: "A clear ODM process from design to dispatch",
     intro:
-      "Every jewelry project is different. AURJA agrees the specifications, sample requirements, order size, payment terms and timeline with the customer before production. No standard lead time or fixed MOQ is promised; the plan is confirmed for each requirement.",
+      "ODM enquiries can start with a design from AURJA's published trade catalogue. We review the requested adaptations and confirm product specifications, sample requirements, order size, payment terms and timeline with you before production. No standard lead time or fixed MOQ is promised; the plan is confirmed for each requirement.",
     sections: [
       {
-        heading: "The steps",
+        heading: "The ODM review and manufacturing steps",
         bullets: [
-          "Brief: share the designs, product types, materials, quantities, target price and destination.",
-          "Specification review: confirm feasibility, diamond type, metal purity and any market requirements.",
-          "Sample: agree whether a sample is needed, its scope and terms.",
-          "Approval: confirm final specifications, quotation and payment terms in writing.",
-          "Production: proceed against the approved order and agreed timeline.",
-          "Quality and compliance: confirm the applicable checks, reports and destination-market hallmarking arrangements.",
-          "Packing and dispatch: agree the shipping method, courier, incoterms and documents for the order.",
+          "1. Select a design: share the catalogue SKU or the published design you want to discuss.",
+          "2. Specify options: outline the requested metal, stones, dimensions, branding and destination-market requirements.",
+          "3. Confirm product details: review feasibility and agree the material, stone and other specifications in writing rather than relying on images alone.",
+          "4. Review design changes: where available and needed, review and approve a CAD or 3D preview before a sample or production step.",
+          "5. Sample and approve: agree whether a sample is needed, then confirm the approved sample and final specifications.",
+          "6. Confirm the order: record quantity, payment terms and timeline in writing.",
+          "7. Production and quality: manufacture against the approved order and confirm applicable checks, reports and destination-market hallmarking arrangements.",
+          "8. Packing and dispatch: agree the shipping method, courier, incoterms and documents for the order.",
         ],
       },
       {
         heading: "Timelines are confirmed per requirement",
         paragraphs: [
-          "Sample and production lead times depend on the designs, materials, quantities and approvals. AURJA confirms the timeline for your project after reviewing the brief rather than publishing a generic estimate.",
+          "Sample and production lead times depend on the design, requested changes, materials, quantities and approvals. AURJA confirms the timeline for your project after reviewing the requirement rather than publishing a generic estimate.",
         ],
       },
     ],
@@ -344,11 +352,11 @@ export const tradePages: Record<TradePageSlug, TradePageContent> = {
   "become-a-partner": {
     title: "Become an AURJA Jewelry Manufacturing Partner",
     description:
-      "Jewelers, showrooms and brands can discuss private-label or OEM diamond jewelry manufacturing with AURJA in Surat.",
+      "Jewelers, showrooms and brands can discuss private-label or ODM diamond jewelry development and manufacturing with AURJA in Surat.",
     eyebrow: "Trade partnerships",
     heading: "Build a manufacturing relationship with AURJA",
     intro:
-      "AURJA partners with jewelers, showrooms and jewelry brands on private-label and OEM diamond jewelry. We are a startup founded in 2026, and we review each partnership directly with the buyer rather than making unverified claims about client numbers or production scale.",
+      "AURJA partners with jewelers, showrooms and jewelry brands on private-label and ODM diamond jewelry. We are a startup founded in 2026, and we review each partnership directly with the buyer rather than making unverified claims about client numbers or production scale.",
     sections: [
       {
         heading: "A practical start",
@@ -361,7 +369,7 @@ export const tradePages: Record<TradePageSlug, TradePageContent> = {
       {
         heading: "What we can discuss",
         paragraphs: [
-          "AURJA offers private-label and OEM work, natural and lab-grown diamond jewelry, no fixed MOQ and gold purities of 9K, 10K, 14K and 18K. Availability and arrangements are confirmed for the individual design and destination market.",
+          "AURJA offers private-label and ODM work, natural and lab-grown diamond jewelry, no fixed MOQ and gold purities of 9K, 10K, 14K and 18K. Availability and arrangements are confirmed for the individual design and destination market.",
         ],
       },
     ],

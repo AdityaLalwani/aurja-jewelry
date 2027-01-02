@@ -42,7 +42,7 @@ export default function AboutPage() {
                   collection.
                 </p>
                 <p className="mt-4 max-w-2xl text-sm leading-7 text-stone-600">
-                  From wholesale sourcing to OEM and private-label production,
+                  From wholesale sourcing to ODM and private-label production,
                   each project is scoped around its own designs, materials,
                   samples and timeline.
                 </p>
